@@ -1,12 +1,5 @@
-[
-  {
-    "relation": ["delegate_permission/common.handle_all_urls"],
-    "target": {
-      "namespace": "android_app",
-      "package_name": "com.clickpos.foodpod",
-      "sha256_cert_fingerprints": [
-        "23:5B:F2:50:52:05:13:62:6F:37:EB:A2:87:8A:D5:4E:1B:BB:33:6F:78:B6:0F:4C:F2:87:77:09:7B:CE:8B:D8"
-      ]
-    }
-  }
-]
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target" : { "namespace": "android_app", "package_name": "com.clickpos.foodpod",
+               "sha256_cert_fingerprints": ["23:5B:F2:50:52:05:13:62:6F:37:EB:A2:87:8A:D5:4E:1B:BB:33:6F:78:B6:0F:4C:F2:87:77:09:7B:CE:8B:D8"] }
+}]
